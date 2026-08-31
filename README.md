@@ -7,8 +7,8 @@
 <h3 align="center">Software Engineer focusing on full-stack development, AI, and scalable systems.</h3>
 
 <p align="center">
-  <a href="https://bejuzb0.github.io/portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-bejuzb0.github.io%2Fportfolio-black?style=for-the-badge&logo=" alt="Portfolio" />
+  <a href="https://ad1tyak.github.io/portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-ad1tyak.github.io%2Fportfolio-black?style=for-the-badge&logo=" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/aditya8132">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -22,11 +22,11 @@
 
 ### 👨‍💻 About Me
 
+- 💼 Working as a **Software Engineer Intern** at **Snowflake**. I am working on Cortex Search engine to minimize query latency by skipping reranking for services with high retrieval quality. 
 - 🎓 Currently pursuing my **M.S. in Computer Science** at the **University of Wisconsin-Madison**.
 - 💼 Previously a **Senior Software Engineer** at **Optum, UnitedHealth Group**.
 - 🚀 Proven track record of optimizing backend pipelines, enhancing user experience, and delivering robust microservices.
-- 💡 Interested in Machine Learning, Artificial Intelligence, Foundation Models, Big Data Systems, and Computer Vision.
-- 📍 Currently in **Madison, Wisconsin**.
+- 💡 Interested in Database Systems, Machine Learning, Artificial Intelligence, Foundation Models, Big Data Systems, and Computer Vision.
 
 ---
 
